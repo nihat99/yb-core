@@ -1,10 +1,2 @@
-/cache
-/node_modules
-/package-lock.json
-/.hypothesis
-__pycache__
-*.pyc
-/.venv
-/scripts/keys.py
-/scripts/networks.py
-/abi
+*.lyx~
+\#*.lyx\#
